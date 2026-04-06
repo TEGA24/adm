@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Control</title>
+    <link rel="stylesheet" href="myaccount.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Admin Panel</h2>
+
+    <!-- Login Section -->
+    <div id="loginSection">
+        <input type="text" id="adminUser" placeholder="Username">
+        <input type="password" id="adminPass" placeholder="Password">
+        <button onclick="loginAdmin()">Login</button>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="adminDashboard" style="display:none;">
+        <h3>Account Control</h3>
+
+        <p><strong>Name:</strong> <span id="name"></span></p>
+        <p><strong>Account Number:</strong> <span id="accNo"></span></p>
+        <p><strong>Current Balance:</strong> ₦<span id="balance"></span></p>
+
+        <input type="number" id="newBalance" placeholder="Enter new balance">
+        <button onclick="updateBalance()">Update Balance</button>
+    </div>
+</div>
+
+<script src="adm.js"></script>
+</body>
+</html>
